@@ -1,0 +1,12 @@
+/node_modules
+/.next
+/out
+/build
+.DS_Store
+*.pem
+npm-debug.log*
+.env*
+next-env.d.ts
+.playwright-mcp/
+.claude/settings.local.json
+.claude/agent-memory/
